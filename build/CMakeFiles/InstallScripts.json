@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"F:/Projects/CHIP-8-Emulator-master/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
